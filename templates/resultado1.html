@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Resultado</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Resultado de compra</h1>
+        <p><strong>Cliente:</strong> {{ nombre }} ({{ edad }} años)</p>
+        <p><strong>Tarros:</strong> {{ tarros }}</p>
+        <p><strong>Total sin descuento:</strong> ${{ "%.0f"|format(total_sin_desc) }}</p>
+        <p><strong>Descuento aplicado:</strong> {{ pct }}%</p>
+        <p><strong>Total a pagar:</strong> ${{ "%.0f"|format(total_final) }}</p>
+        <a href="/" class="volver">← Volver al menú</a>
+    </div>
+</body>
+</html>

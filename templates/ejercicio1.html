@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 1</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Compra de Pinturas</h1>
+        <form action="/resultado1" method="POST">
+            <label>Nombre:</label>
+            <input type="text" name="nombre" required>
+            <label>Edad:</label>
+            <input type="number" name="edad" required>
+            <label>Cantidad de tarros:</label>
+            <input type="number" name="tarros" required>
+            <button type="submit" class="btn btn-uno">Calcular</button>
+        </form>
+        <a href="/" class="volver">← Volver al menú</a>
+    </div>
+</body>
+</html>
